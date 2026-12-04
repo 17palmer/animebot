@@ -1,0 +1,15 @@
+services:
+  - type: worker
+    name: animebot
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    autoDeploy: true
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: CLIENT_ID
+        value: "1578348291001684018"
+      - key: WATCHMODE_REGION
+        value: "ES"
